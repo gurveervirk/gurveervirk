@@ -7,7 +7,7 @@ Software engineer based in Hyderabad, India. I build enterprise platforms in Jav
 - **[deputy](https://github.com/gurveervirk/deputy)**: local-first code-intelligence CLI for Python and Java. It indexes classes, functions and imports in SQLite so coding agents can search, inspect and resolve large codebases through a reusable Agent Skill. [Docs](https://gurveervirk.github.io/deputy/)
 - **[deproc](https://github.com/gurveervirk/deproc)**: language-agnostic static-analysis framework behind deputy: Tree-sitter analysis for Python and Java, deterministic entity IDs and fully-qualified-name resolution.
 
-## Selected projects
+## Previous projects
 
 - **[text2cypher-eval](https://github.com/gurveervirk/text2cypher-eval)**: compares four techniques for natural-language-to-Cypher generation on Qwen2.5-Coder-3B. GRPO fine-tuning reached 48% against a 20% baseline (50 examples, best of 5).
 - **[ToK](https://github.com/gurveervirk/ToK)**: full-stack RAG app for chatting with your documents (React, Flask, LlamaIndex, Neo4j, Ollama).
